@@ -4,7 +4,6 @@ Website for The Benner Team (Mitch & Ashley Benner), RE/MAX Alliance, Fort Colli
 A single static page (`index.html`) with images in `images/`, hosted on GitHub Pages.
 
 ## Before launch
-- Optional: add license numbers to the footer, and a Formspree form ID (FORM_ENDPOINT in index.html) so form messages arrive directly instead of opening the visitor's email app.
 
 ## Going live
 1. Settings → Pages: deploy from the `main` branch, root folder. Custom domain: `bennerre.com` (the `CNAME` file sets this).

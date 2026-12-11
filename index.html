@@ -265,21 +265,8 @@
   .cline{display:grid;grid-template-columns:140px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line-d);text-decoration:none;color:var(--ink);align-items:baseline}
   .cline span:last-child{font-size:1.15rem}
   a.cline:hover span:last-child{color:var(--orange-d)}
-  form#contact-form{display:grid;grid-template-columns:1fr 1fr;gap:30px 30px}
-  #contact-form .full{grid-column:1/-1}
-  #contact-form label.fl{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:6px}
-  #contact-form input:not([type=radio]),#contact-form textarea{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:10px 0 12px;font:inherit;font-size:1.15rem;color:var(--ink);border-radius:0;outline:none;transition:border-color .2s}
-  #contact-form input:focus,#contact-form textarea:focus{border-color:var(--orange-d)}
-  #contact-form textarea{min-height:110px;resize:vertical}
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chips label{cursor:pointer;margin:0}
-  .chips input{position:absolute;opacity:0;width:1px;height:1px}
-  .chips span{display:inline-block;padding:10px 16px;border:1px solid var(--ink);font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;transition:.2s}
-  .chips input:checked+span{background:var(--ink);color:var(--paper)}
-  .chips input:focus-visible+span{outline:2px solid var(--orange-d);outline-offset:2px}
-  .form-msg{grid-column:1/-1;padding:16px;display:none;font-family:var(--mono);font-size:.82rem}
-  .form-msg.ok{display:block;background:var(--ink);color:var(--paper)}
-  .form-msg.err{display:block;border:1px solid var(--orange-d);color:var(--orange-d)}
+  .contact-lines{align-self:end}
+  .contact-lines .clines{margin-top:0}
   .hidden{display:none}
 
   .social{display:flex;flex-wrap:wrap;gap:10px 22px}
@@ -367,7 +354,6 @@
     .svc .num{margin-bottom:24px}
     .search{padding:30px 20px}
     #home-search{grid-template-columns:1fr 1fr}
-    form#contact-form{grid-template-columns:1fr}
     .tgrid{columns:1}
     .reel-stage{aspect-ratio:4/5}
     .reel-bar{gap:12px}
@@ -729,7 +715,7 @@
       </div>
       <div class="rv">
         <p>A free, no-pressure market analysis based on real sales in your neighborhood, not a robot's guess.</p>
-        <a href="#contact" class="btn btn-dark" data-interest="Selling">Get my home value <span class="arr">→</span></a>
+        <a href="#contact" class="btn btn-dark">Get my home value <span class="arr">→</span></a>
       </div>
     </div>
   </section>
@@ -889,7 +875,10 @@
       <div class="rv">
         <p class="label" style="margin-bottom:22px"><b>(08)</b> Contact</p>
         <h2>Let's talk about <em>your move.</em></h2>
-        <p style="color:var(--muted-d);font-size:1.08rem;max-width:420px">Send us a note and we’ll get back to you within one business day. Prefer to call or text? Go for it.</p>
+        <p style="color:var(--muted-d);font-size:1.08rem;max-width:420px">Call, text or email either of us. We’ll get back to you within one business day.</p>
+      </div>
+
+      <div class="rv contact-lines">
         <div class="clines">
           <div class="cline"><span class="label">Mitch</span><span><a href="tel:+19702148430" class="link">970.214.8430</a><br><a href="mailto:mitch.benner55@gmail.com" class="link">mitch.benner55@gmail.com</a></span></div>
           <div class="cline"><span class="label">Ashley</span><span><a href="tel:+13039477006" class="link">303.947.7006</a><br><a href="mailto:ashjbenner@gmail.com" class="link">ashjbenner@gmail.com</a></span></div>
@@ -899,32 +888,6 @@
             <a href="https://www.instagram.com/bennerrealestate/" target="_blank" rel="noopener" aria-label="The Benner Team on Instagram (@bennerrealestate)"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" class="dot"/></svg><span>@bennerrealestate</span></a>
           </div></div>
         </div>
-      </div>
-
-      <div class="rv">
-        <!-- Contact form opens the visitor's email app with the message filled in, addressed to Mitch and Ashley.
-             To receive messages directly instead, set up a free form at formspree.io and set FORM_ENDPOINT in the script below. -->
-        <form id="contact-form">
-          <input type="hidden" name="_subject" value="New inquiry from bennerre.com">
-          <p class="hidden"><label>Leave blank <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
-          <div class="full">
-            <span class="fl label" style="display:block;margin-bottom:12px">I'm interested in</span>
-            <div class="chips" role="radiogroup" aria-label="I'm interested in">
-              <label><input type="radio" name="interest" value="Buying" checked><span>Buying</span></label>
-              <label><input type="radio" name="interest" value="Selling"><span>Selling</span></label>
-              <label><input type="radio" name="interest" value="Buying & selling"><span>Both</span></label>
-              <label><input type="radio" name="interest" value="Relocating"><span>Relocating</span></label>
-              <label><input type="radio" name="interest" value="Just exploring"><span>Just exploring</span></label>
-            </div>
-          </div>
-          <div><label class="fl" for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
-          <div><label class="fl" for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-          <div><label class="fl" for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div><label class="fl" for="area">Areas of interest</label><input id="area" name="area" placeholder="Loveland, Windsor…"></div>
-          <div class="full"><label class="fl" for="message">Message</label><textarea id="message" name="message" placeholder="Tell us a bit about what you're looking for."></textarea></div>
-          <div class="full"><button type="submit" class="btn btn-dark" style="width:100%;justify-content:center">Send message <span class="arr">→</span></button></div>
-          <div class="form-msg" role="status" aria-live="polite"></div>
-        </form>
       </div>
     </div>
   </section>
@@ -1045,49 +1008,6 @@
     });
   }));
 
-  // "Get my home value" preselects Selling
-  document.querySelectorAll('[data-interest]').forEach(a => a.addEventListener('click', () => {
-    const r = document.querySelector('input[name="interest"][value="' + a.dataset.interest + '"]');
-    if (r) r.checked = true;
-  }));
-
-  // Contact form: opens the visitor's email app with the message filled in.
-  // To receive submissions directly, set FORM_ENDPOINT to a Formspree URL (https://formspree.io/f/ID).
-  const FORM_ENDPOINT = '';
-  const TO = 'mitch.benner55@gmail.com', CC = 'ashjbenner@gmail.com';
-  const form = document.getElementById('contact-form');
-  const msg = form.querySelector('.form-msg');
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    msg.className = 'form-msg';
-    const d = new FormData(form);
-    if (FORM_ENDPOINT) {
-      try {
-        const res = await fetch(FORM_ENDPOINT, {method: 'POST', headers: {'Accept': 'application/json'}, body: d});
-        if (!res.ok) throw new Error(res.status);
-        form.reset();
-        msg.textContent = "Thanks. Your message is on its way. We’ll be in touch within one business day.";
-        msg.classList.add('ok');
-      } catch (err) {
-        msg.textContent = "Sorry, the message couldn't be sent. Please call or text Mitch at 970.214.8430.";
-        msg.classList.add('err');
-      }
-      return;
-    }
-    const body = [
-      'Interested in: ' + (d.get('interest') || ''),
-      'Name: ' + (d.get('name') || ''),
-      'Email: ' + (d.get('email') || ''),
-      'Phone: ' + (d.get('phone') || ''),
-      'Areas of interest: ' + (d.get('area') || ''),
-      '',
-      d.get('message') || ''
-    ].join('\n');
-    const subject = 'Website inquiry: ' + (d.get('interest') || 'Hello') + ' from ' + (d.get('name') || 'a visitor');
-    window.location.href = 'mailto:' + TO + '?cc=' + encodeURIComponent(CC) + '&subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    msg.textContent = "Your email app should open with your message ready to send. If it doesn't, email " + TO + " or call or text Mitch at 970.214.8430.";
-    msg.classList.add('ok');
-  });
 </script>
 </body>
 </html>
