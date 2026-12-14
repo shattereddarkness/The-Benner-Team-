@@ -67,6 +67,25 @@
   header.site.scrolled{background:rgba(12,12,13,.82);backdrop-filter:blur(14px);border-color:var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
   .brand{display:flex;align-items:center;gap:18px;text-decoration:none}
+  .lst-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+  .lst{background:var(--ink-2);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+  .lst-media{position:relative;aspect-ratio:16/10;background:var(--ink-3);overflow:hidden}
+  .lst-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .lst-topo{position:absolute;inset:0;width:100%;height:100%}
+  .lst-place{position:absolute;left:20px;bottom:16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--paper)}
+  .lst-tag{position:absolute;left:20px;top:16px;background:var(--red);color:#fff;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+  .lst-body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+  .lst-price{font-family:var(--serif);font-size:2.4rem;line-height:1;margin:0 0 12px}
+  .lst-body h3{font-size:1.7rem;margin:0 0 6px}
+  .lst-city{margin:0 0 18px}
+  .lst-facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 18px}
+  .lst-facts li{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;border:1px solid var(--line);padding:6px 10px;white-space:nowrap}
+  .lst-desc{color:var(--muted);font-size:1rem;margin:0 0 22px}
+  .lst-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .lst-link{color:var(--paper);text-decoration:none;font-family:var(--mono);letter-spacing:.12em}
+  .lst-link:hover{color:var(--orange)}
+  .lst-more{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+  @media(max-width:800px){.lst-grid{grid-template-columns:minmax(0,1fr)}.lst-price{font-size:2rem}}
   .brand img{height:34px;width:auto;display:block}
   .brand .balloon{height:38px;margin-right:-6px}
   .brand .name{font-family:var(--serif);font-size:1.6rem;line-height:1;padding-left:18px;border-left:1px solid var(--line)}
@@ -386,6 +405,7 @@
     </a>
     <ul id="menu">
       <li><a href="#search">Search</a></li>
+      <li><a href="#listings">Listings</a></li>
       <li><a href="#communities">Communities</a></li>
       <li><a href="#reviews">Reviews</a></li>
       <li><a href="#team">The Team</a></li>
@@ -612,10 +632,64 @@
     </div>
   </section>
 
+  <section id="listings">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="label"><b>(03)</b> Our listings</span>
+        <div>
+          <h2>Featured <em>listings.</em></h2>
+          <p>Homes and land we're representing right now. Call or text for details or a private showing.</p>
+        </div>
+      </div>
+      <div class="lst-grid">
+        <article class="lst rv">
+          <div class="lst-media">
+            <svg class="lst-topo" aria-hidden="true" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#5c86d6" stroke-width="1" opacity=".35"><ellipse cx="250" cy="120" rx="30" ry="20" transform="rotate(-8 250 120)"></ellipse><ellipse cx="250" cy="120" rx="56" ry="38" transform="rotate(-5 250 120)"></ellipse><ellipse cx="250" cy="120" rx="82" ry="56" transform="rotate(-2 250 120)"></ellipse><ellipse cx="250" cy="120" rx="108" ry="74" transform="rotate(1 250 120)"></ellipse><ellipse cx="250" cy="120" rx="134" ry="92" transform="rotate(4 250 120)"></ellipse><ellipse cx="250" cy="120" rx="160" ry="110" transform="rotate(7 250 120)"></ellipse><ellipse cx="250" cy="120" rx="186" ry="128" transform="rotate(10 250 120)"></ellipse><ellipse cx="250" cy="120" rx="212" ry="146" transform="rotate(13 250 120)"></ellipse><ellipse cx="250" cy="120" rx="238" ry="164" transform="rotate(16 250 120)"></ellipse></g><g fill="none" stroke="#ff3b4e" stroke-width="1.2" opacity=".8"><ellipse cx="250" cy="120" rx="16" ry="11"></ellipse><ellipse cx="250" cy="120" rx="5" ry="3.5"></ellipse></g></svg>
+            <span class="lst-place">Gill · Weld County</span>
+            <span class="lst-tag">Active</span>
+          </div>
+          <div class="lst-body">
+            <p class="lst-price">$600,000</p>
+            <h3>27476 County Road 66</h3>
+            <p class="label lst-city">Gill, CO 80624</p>
+            <ul class="lst-facts"><li>4 beds</li><li>2 baths</li><li>2,306 sq ft</li><li>1 acre</li></ul>
+            <p class="lst-desc">Built in 2023 on a full acre east of Greeley, with a quartz-style island, sliding glass doors and room to spread out.</p>
+            <div class="lst-foot">
+              <span>MLS IR1073064</span>
+              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="lst rv">
+          <div class="lst-media">
+            <svg class="lst-topo" aria-hidden="true" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#5c86d6" stroke-width="1" opacity=".35"><ellipse cx="160" cy="140" rx="30" ry="20" transform="rotate(-8 160 140)"></ellipse><ellipse cx="160" cy="140" rx="56" ry="38" transform="rotate(-5 160 140)"></ellipse><ellipse cx="160" cy="140" rx="82" ry="56" transform="rotate(-2 160 140)"></ellipse><ellipse cx="160" cy="140" rx="108" ry="74" transform="rotate(1 160 140)"></ellipse><ellipse cx="160" cy="140" rx="134" ry="92" transform="rotate(4 160 140)"></ellipse><ellipse cx="160" cy="140" rx="160" ry="110" transform="rotate(7 160 140)"></ellipse><ellipse cx="160" cy="140" rx="186" ry="128" transform="rotate(10 160 140)"></ellipse><ellipse cx="160" cy="140" rx="212" ry="146" transform="rotate(13 160 140)"></ellipse><ellipse cx="160" cy="140" rx="238" ry="164" transform="rotate(16 160 140)"></ellipse></g><g fill="none" stroke="#ff3b4e" stroke-width="1.2" opacity=".8"><ellipse cx="160" cy="140" rx="16" ry="11"></ellipse><ellipse cx="160" cy="140" rx="5" ry="3.5"></ellipse></g></svg>
+            <span class="lst-place">Loveland · Larimer County</span>
+            <span class="lst-tag">Just listed</span>
+          </div>
+          <div class="lst-body">
+            <p class="lst-price">$600,000</p>
+            <h3>621 Split Rock Dr</h3>
+            <p class="label lst-city">Loveland, CO 80537</p>
+            <ul class="lst-facts"><li>Land</li><li>1.39 acres</li><li>PUD</li></ul>
+            <p class="lst-desc">A Planned Unit Development approved for up to 9 townhome or condo units, with commercial and/or residential uses. Utilities are on or directly adjacent to the lot.</p>
+            <div class="lst-foot">
+              <span>Listed by The Benner Team</span>
+              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="lst-more rv">
+        <a href="#search" class="btn">Search all homes <span class="arr">→</span></a>
+        <a href="tel:+19702148430" class="btn btn-solid">Call 970.214.8430 <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="reviews" class="light">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="label"><b>(03)</b> Client reviews</span>
+        <span class="label"><b>(04)</b> Client reviews</span>
         <div><h2>Don't take <em>our</em> word for it.</h2><p>What Mitch’s past clients have to say.</p></div>
       </div>
       <div class="rv-top">
@@ -707,7 +781,7 @@
   <section id="communities" class="light" style="padding-top:20px">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="label"><b>(04)</b> Communities</span>
+        <span class="label"><b>(05)</b> Communities</span>
         <div>
           <h2>Northern Colorado, <em>town by town.</em></h2>
           <p>From college-town neighborhoods to small towns with room to breathe. Tap a town to see homes for sale there.</p>
@@ -741,7 +815,7 @@
     <span class="big" aria-hidden="true">value</span>
     <div class="wrap">
       <div class="rv">
-        <p class="label" style="margin-bottom:22px">(05) Home value</p>
+        <p class="label" style="margin-bottom:22px">(06) Home value</p>
         <h2>What's your home <em>worth today?</em></h2>
       </div>
       <div class="rv">
@@ -758,7 +832,7 @@
           <img src="images/benner-team.jpg" alt="Mitch and Ashley Benner among fall trees" width="1200" height="1500">
         </div>
         <div class="team-copy rv">
-          <p class="label" style="margin-bottom:22px"><b>(06)</b> The team</p>
+          <p class="label" style="margin-bottom:22px"><b>(07)</b> The team</p>
           <h2>Meet <em>The Benner Team.</em></h2>
           <p>We’re Mitch and Ashley Benner, a husband-and-wife real estate team with REMAX Alliance in Fort Collins. We love what we do: serving people well, helping families buy and sell homes, and having a good time along the way.</p>
           <p>Real estate is about more than closing a deal. It’s about the people and the places we call home, so we show up for this community well beyond the closing table, finding ways to give back and make Fort Collins and the towns around it an even better place to live.</p>
@@ -890,7 +964,7 @@
   <section id="process" style="padding-top:40px">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="label"><b>(07)</b> The process</span>
+        <span class="label"><b>(08)</b> The process</span>
         <div><h2>Four steps <em>to the keys.</em></h2></div>
       </div>
       <div class="steps">
@@ -905,7 +979,7 @@
   <section id="contact" class="contact light">
     <div class="wrap contact-grid">
       <div class="rv">
-        <p class="label" style="margin-bottom:22px"><b>(08)</b> Contact</p>
+        <p class="label" style="margin-bottom:22px"><b>(09)</b> Contact</p>
         <h2>Let's talk about <em>your move.</em></h2>
         <p style="color:var(--muted-d);font-size:1.08rem;max-width:420px">Call, text or email either of us. We’ll get back to you within one business day.</p>
       </div>
