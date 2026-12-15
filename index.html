@@ -407,11 +407,11 @@
       <span class="name">The Benner Team</span>
     </a>
     <ul id="menu">
+      <li><a href="#team">The Team</a></li>
       <li><a href="#search">Search</a></li>
       <li><a href="#listings">Listings</a></li>
       <li><a href="#communities">Communities</a></li>
       <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#team">The Team</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a href="#contact" class="btn btn-solid">Let's talk <span class="arr">→</span></a>
@@ -490,344 +490,6 @@
     </div>
   </div>
 
-  <section id="help">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="label"><b>(01)</b> Services</span>
-        <div>
-          <h2>Buying, selling, or <em>moving here.</em></h2>
-          <p>Every move is different. Here's how we make yours a good one.</p>
-        </div>
-      </div>
-      <div class="services">
-        <article class="svc rv">
-          <span class="num">01 / Buy</span>
-          <h3>Buying a home</h3>
-          <ul><li>Neighborhood and school guidance</li><li>Early access to new listings</li><li>Offer strategy that wins</li><li>Inspection through closing</li></ul>
-        </article>
-        <article class="svc rv">
-          <span class="num">02 / Sell</span>
-          <h3>Selling your home</h3>
-          <ul><li>Pricing based on local sales data</li><li>Prep, staging and pro photography</li><li>Marketing that reaches buyers</li><li>Clear updates at every step</li></ul>
-        </article>
-        <article class="svc rv">
-          <span class="num">03 / Relocate</span>
-          <h3>Relocating to NoCo</h3>
-          <ul><li>Virtual tours and video walkthroughs</li><li>Commute and lifestyle matching</li><li>Local tips and trusted pros</li><li>Remote-friendly closings</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="search" style="padding-top:0">
-    <div class="wrap">
-      <div class="search rv">
-        <div class="search-top">
-          <div>
-            <p class="label" style="margin-bottom:18px"><b>(02)</b> Search homes</p>
-            <h2>Find your <em>next place.</em></h2>
-          </div>
-          <span class="label live"><i></i> Live MLS listings · updated daily</span>
-        </div>
-        <form id="home-search" method="GET" action="https://www.coloproperty.com/listing/list" target="_blank" rel="noopener">
-          <input type="hidden" name="searchFor" value="listing">
-          <input type="hidden" name="reportFormat" value="quick">
-          <input type="hidden" name="exclStatus" value=",S">
-          <div class="sf sf-town">
-            <label for="s-town">Town</label>
-            <select id="s-town" name="cityIds">
-              <option value="62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65">All NoCo towns</option>
-              <option value="8">Berthoud</option>
-              <option value="22">Eaton</option>
-              <option value="26">Evans</option>
-              <option value="30">Fort Collins</option>
-              <option value="33">Frederick</option>
-              <option value="37">Gill</option>
-              <option value="40">Greeley</option>
-              <option value="47">Johnstown</option>
-              <option value="55">Laporte</option>
-              <option value="62">Loveland</option>
-              <option value="65">Mead</option>
-              <option value="68">Milliken</option>
-              <option value="89">Severance</option>
-              <option value="95">Timnath</option>
-              <option value="100">Wellington</option>
-              <option value="104">Windsor</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-type">Property type</label>
-            <select id="s-type" name="typeIds">
-              <option value="1,2">All homes</option>
-              <option value="1">Houses only</option>
-              <option value="2">Condos &amp; townhomes</option>
-              <option value="7">Land</option>
-              <option value="8">Farm &amp; ranch</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-min">Min price</label>
-            <select id="s-min" name="prMin">
-              <option value="">No min</option>
-              <option value="200000">$200K</option>
-              <option value="300000">$300K</option>
-              <option value="400000">$400K</option>
-              <option value="500000">$500K</option>
-              <option value="600000">$600K</option>
-              <option value="700000">$700K</option>
-              <option value="800000">$800K</option>
-              <option value="1000000">$1M</option>
-              <option value="1250000">$1.25M</option>
-              <option value="1500000">$1.5M</option>
-              <option value="2000000">$2M</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-max">Max price</label>
-            <select id="s-max" name="prMax">
-              <option value="">No max</option>
-              <option value="300000">$300K</option>
-              <option value="400000">$400K</option>
-              <option value="500000">$500K</option>
-              <option value="600000">$600K</option>
-              <option value="700000">$700K</option>
-              <option value="800000">$800K</option>
-              <option value="1000000">$1M</option>
-              <option value="1250000">$1.25M</option>
-              <option value="1500000">$1.5M</option>
-              <option value="2000000">$2M</option>
-              <option value="3000000">$3M</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-bed">Beds</label>
-            <select id="s-bed" name="bed">
-              <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-bath">Baths</label>
-            <select id="s-bath" name="bath">
-              <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
-            </select>
-          </div>
-          <div class="sf">
-            <label for="s-sort">Sort by</label>
-            <select id="s-sort" name="orderBy">
-              <option value="prAsc">Low to high</option>
-              <option value="prDsc">High to low</option>
-              <option value="sqftDsc">Largest first</option>
-            </select>
-          </div>
-          <button type="submit" class="btn btn-solid search-go">Search homes <span class="arr">→</span></button>
-        </form>
-        <div class="quick">
-          <span class="label" style="margin-right:6px">Popular</span>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62&amp;typeIds=1,2&amp;orderBy=prAsc">Loveland</a>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=30&amp;typeIds=1,2&amp;orderBy=prAsc">Fort Collins</a>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=1,2&amp;prMax=450000&amp;orderBy=prAsc">Under $450K</a>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=1,2&amp;prMin=1000000&amp;orderBy=prDsc">Luxury $1M+</a>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=8&amp;orderBy=prAsc">Acreage &amp; ranches</a>
-          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/default/searchFor/openhouse">Open houses</a>
-        </div>
-        <p class="search-note">Results open in a new tab on ColoProperty.com, powered by IRES MLS. See something you like? <a href="#contact" class="link">Ask us</a> to set up a showing.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="listings">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="label"><b>(03)</b> Our listings</span>
-        <div>
-          <h2>Featured <em>listings.</em></h2>
-          <p>Homes and land we're representing right now. Call or text for details or a private showing.</p>
-        </div>
-      </div>
-      <div class="lst-grid">
-        <article class="lst rv">
-          <div class="lst-media">
-            <a class="lst-photo" href="https://www.coloproperty.com/listing/details/1377556" target="_blank" rel="noopener" aria-label="See 27476 County Road 66 on ColoProperty"><img src="images/listing-cr66-gill.jpg" alt="27476 County Road 66, Gill, CO" loading="lazy"></a>
-            <span class="lst-place">Gill · Weld County</span>
-            <span class="lst-tag">Active</span>
-          </div>
-          <div class="lst-body">
-            <p class="lst-price">$585,000</p>
-            <h3>27476 County Road 66</h3>
-            <p class="label lst-city">Gill, CO 80624</p>
-            <ul class="lst-facts"><li>4 beds</li><li>2 baths</li><li>2,306 sq ft</li><li>1 acre</li></ul>
-            <p class="lst-desc">Built in 2023 on a full acre east of Greeley, with a quartz-style island, sliding glass doors and room to spread out.</p>
-            <div class="lst-foot">
-              <span>MLS IR1073064</span>
-              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="lst rv">
-          <div class="lst-media">
-            <a class="lst-photo" href="https://www.coloproperty.com/listing/details/1377608" target="_blank" rel="noopener" aria-label="See 621 Split Rock Dr on ColoProperty"><img src="images/listing-split-rock.jpg" alt="Plat map of 621 Split Rock Dr lot, Mineral First Subdivision, Loveland" loading="lazy"></a>
-            <span class="lst-place">Loveland · Larimer County</span>
-            <span class="lst-tag">Just listed</span>
-          </div>
-          <div class="lst-body">
-            <p class="lst-price">$600,000</p>
-            <h3>621 Split Rock Dr</h3>
-            <p class="label lst-city">Loveland, CO 80537</p>
-            <ul class="lst-facts"><li>Land</li><li>1.39 acres</li><li>PUD</li></ul>
-            <p class="lst-desc">A Planned Unit Development approved for up to 9 townhome or condo units, with commercial and/or residential uses. Utilities are on or directly adjacent to the lot.</p>
-            <div class="lst-foot">
-              <span>MLS IR1073115</span>
-              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="lst-more rv">
-        <a href="#search" class="btn">Search all homes <span class="arr">→</span></a>
-        <a href="tel:+19702148430" class="btn btn-solid">Call 970.214.8430 <span class="arr">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="reviews" class="light">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="label"><b>(04)</b> Client reviews</span>
-        <div><h2>Don't take <em>our</em> word for it.</h2><p>What Mitch’s past clients have to say.</p></div>
-      </div>
-      <div class="rv-top">
-        <div class="rv-feature rv">
-          <p class="feature-q">Mitch is a human being, <em>not a robot.</em></p>
-          <p class="feature-body">He makes you feel totally comfortable, and explains everything you don’t understand in a way that makes sense to you. He is your best advocate, and makes sure that everything gets done the way it is supposed to. He was recommended by a close friend, and I would recommend him as well. Thanks for everything Mitch!!</p>
-          <span class="who">Yolanda B. — via Testimonial Tree</span>
-        </div>
-        <div class="rv-scores rv">
-          <a class="score" href="https://maps.google.com/?cid=13756215870699940094" target="_blank" rel="noopener">
-            <b>5.0</b>
-            <span><span class="stars">★★★★★</span><span class="label">17 reviews on Google →</span></span>
-          </a>
-          <a class="score" href="https://www.zillow.com/profile/mbenner4" target="_blank" rel="noopener">
-            <b>5.0</b>
-            <span><span class="stars">★★★★★</span><span class="label">Mitch’s 22 reviews on Zillow →</span></span>
-          </a>
-          <div class="score">
-            <b>38</b>
-            <span><span class="stars">★★★★★</span><span class="label">Mitch’s 5-star rating · 38 testimonials<br>via Testimonial Tree</span></span>
-          </div>
-        </div>
-      </div>
-      <div class="tgrid">
-          <figure class="tcard rv">
-            <blockquote>Mitch drove my boyfriend and I all around northern Colorado until we found the right house for us. He’s a wonderful guy and exceptional realtor! He will listen to your needs and provide you with as many options as you can handle to find your perfect house. 10/10 recommend!!</blockquote>
-            <figcaption><span class="tname">Cynthia C.</span><span class="label">Google · Buyers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch has helped us buy two of our homes and has been the greatest support in both experiences! He guided us through our first home buying experience, answered all of our questions and made us feel comfortable with such a big decision. When we decided to sell our home, he made it very easy to get our home ready to sell.</blockquote>
-            <figcaption><span class="tname">Lana F.</span><span class="label">Google · Buyers &amp; sellers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch came through big for me on a first-time purchase in a &quot;time is of the essence&quot; period when rates were rapidly on the rise. His knowledge, experience, and established procedures were invaluable and made the entire process extremely smooth and quick.</blockquote>
-            <figcaption><span class="tname">Adam C.</span><span class="label">Google · First-time buyer</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch is the man! Best part of what he does is letting you decide what you want to see. He never pressures you or rushes your decisions. He stands by to assist and was instrumental in helping us not only buy a house, but find the best rates.</blockquote>
-            <figcaption><span class="tname">Ian R.</span><span class="label">Google · Buyers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch helped my husband &amp; I find our perfect home when we were moving from out of state and then again a few years later when we wanted to move out of town. He really helped us understand the process &amp; is so personable. He made us feel like family &amp; we are so forever grateful!</blockquote>
-            <figcaption><span class="tname">Allison G.</span><span class="label">Google · Relocating buyers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch has been our realtor for quite a while now, on multiple transactions, and he has always gone above and beyond! There are so many realtors out there now, but long-term experience across different economic times is worth finding the right one!</blockquote>
-            <figcaption><span class="tname">Joshua B.</span><span class="label">Google · Repeat clients</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch is a phenomenal realtor. He asks the right questions to understand your needs and get you where you need to be. You can tell he has vast experience in the northern Colorado market. He knows where the market is and where it&#x27;s going, which allows you to plan accordingly. As an out of town seller, Mitch handled everything for me! I was in great hands. Thank you!</blockquote>
-            <figcaption><span class="tname">Brent U.</span><span class="label">Testimonial Tree · Out-of-town seller</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>We live in Virginia, over 1600 miles away from Greeley. Mitch did a wonderful job walking us through each step of purchasing a home. He went above and beyond answering questions, FaceTiming us for tours, and taking care of every little detail!</blockquote>
-            <figcaption><span class="tname">Max &amp; Janet T.</span><span class="label">Testimonial Tree · Buyers, Greeley</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch was the perfect realtor. Never pushy and seemed one step ahead when we asked questions or inquired about properties. A+ Realtor.</blockquote>
-            <figcaption><span class="tname">Home buyers</span><span class="label">Zillow · Johnstown</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch kept in constant contact with me throughout the process. First time buying a home in 20 years, and in a completely new state. Mitch walked me through every question I had, showed us everything about the areas I was looking in, and was completely honest throughout. Ended up getting exactly what I was looking for.</blockquote>
-            <figcaption><span class="tname">Josh M.</span><span class="label">Testimonial Tree · Relocating buyer</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch is attentive, responsive, patient, knowledgable, diligent, and so much fun! More than just an agent, he and his family have become dear friends.</blockquote>
-            <figcaption><span class="tname">Richard &amp; Stacy W.</span><span class="label">Testimonial Tree</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch was extremely professional and knowledgeable during each stage of selling our home. He checked in frequently to be sure we understood each step. We would highly recommend Mitch to anyone for their real estate needs.</blockquote>
-            <figcaption><span class="tname">Mike &amp; Lisa M.</span><span class="label">Testimonial Tree · Sellers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch did a great job selling our house. He had a concrete plan put together, we stuck with it and everything went better than we had hoped. I&#x27;ve already recommended him to a few friends and will continue to do so in the future.</blockquote>
-            <figcaption><span class="tname">Marcin T.</span><span class="label">Testimonial Tree · Sellers</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch was with us 100% of the way, always answered any questions we had. He was honest, driven and committed to every aspect of the process.</blockquote>
-            <figcaption><span class="tname">Spencer S. &amp; Joy D.</span><span class="label">Testimonial Tree</span></figcaption>
-          </figure>
-          <figure class="tcard rv">
-            <blockquote>Mitch was wonderful to work with and helped us find the perfect first home!</blockquote>
-            <figcaption><span class="tname">Buyers &amp; sellers</span><span class="label">Zillow · Windsor</span></figcaption>
-          </figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="communities" class="light" style="padding-top:20px">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="label"><b>(05)</b> Communities</span>
-        <div>
-          <h2>Northern Colorado, <em>town by town.</em></h2>
-          <p>From college-town neighborhoods to small towns with room to breathe. Tap a town to see homes for sale there.</p>
-        </div>
-      </div>
-      <div class="filters" role="group" aria-label="Filter communities by county">
-        <button class="on" data-f="all">All</button>
-        <button data-f="larimer">Larimer County</button>
-        <button data-f="weld">Weld County</button>
-      </div>
-      <div class="towns">
-        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=62" target="_blank" rel="noopener"><span class="n">01</span><h3>Loveland</h3><span class="county">Larimer Co.</span><p>Lakes, public sculpture, and the gateway to Big Thompson Canyon.</p><span class="go">→</span></a>
-        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=30" target="_blank" rel="noopener"><span class="n">02</span><h3>Fort Collins</h3><span class="county">Larimer Co.</span><p>Old Town, Colorado State University, and trails up to Horsetooth Reservoir.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=40" target="_blank" rel="noopener"><span class="n">03</span><h3>Greeley</h3><span class="county">Weld Co.</span><p>Home of the University of Northern Colorado, with a wide range of prices.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=104" target="_blank" rel="noopener"><span class="n">04</span><h3>Windsor</h3><span class="county">Weld / Larimer Co.</span><p>Lakeside neighborhoods and golf communities between Fort Collins and Greeley.</p><span class="go">→</span></a>
-        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=95" target="_blank" rel="noopener"><span class="n">05</span><h3>Timnath</h3><span class="county">Larimer Co.</span><p>Newer construction and planned communities just east of Fort Collins.</p><span class="go">→</span></a>
-        <a class="town" data-c="larimer weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=8" target="_blank" rel="noopener"><span class="n">06</span><h3>Berthoud</h3><span class="county">Larimer / Weld Co.</span><p>Small-town main street with mountain views and easy I-25 access.</p><span class="go">→</span></a>
-        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=100" target="_blank" rel="noopener"><span class="n">07</span><h3>Wellington</h3><span class="county">Larimer Co.</span><p>A quieter, close-knit town a short drive north of Fort Collins.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=47" target="_blank" rel="noopener"><span class="n">08</span><h3>Johnstown</h3><span class="county">Weld / Larimer Co.</span><p>A fast-growing town with new neighborhoods and quick I-25 access.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=22" target="_blank" rel="noopener"><span class="n">09</span><h3>Eaton</h3><span class="county">Weld Co.</span><p>Small-town living with a strong community feel, just north of Greeley.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=26" target="_blank" rel="noopener"><span class="n">10</span><h3>Evans</h3><span class="county">Weld Co.</span><p>Established and newer neighborhoods along Greeley&#x27;s southern edge.</p><span class="go">→</span></a>
-        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=55" target="_blank" rel="noopener"><span class="n">11</span><h3>Laporte</h3><span class="county">Larimer Co.</span><p>Acreage, horse properties and foothills views northwest of Fort Collins.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=33" target="_blank" rel="noopener"><span class="n">12</span><h3>Frederick</h3><span class="county">Weld Co.</span><p>Growing southern Weld suburb with quick access to Boulder and Denver.</p><span class="go">→</span></a>
-        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=37" target="_blank" rel="noopener"><span class="n">13</span><h3>Gill</h3><span class="county">Weld Co.</span><p>Rural properties and wide-open space out on the eastern plains.</p><span class="go">→</span></a>
-      </div>
-      <p class="towns-note">Also serving Severance, Milliken and Mead.</p>
-    </div>
-  </section>
-
-  <section id="valuation" class="val">
-    <span class="big" aria-hidden="true">value</span>
-    <div class="wrap">
-      <div class="rv">
-        <p class="label" style="margin-bottom:22px">(06) Home value</p>
-        <h2>What's your home <em>worth today?</em></h2>
-      </div>
-      <div class="rv">
-        <p>A free, no-pressure market analysis based on real sales in your neighborhood, not a robot's guess.</p>
-        <a href="#contact" class="btn btn-dark">Get my home value <span class="arr">→</span></a>
-      </div>
-    </div>
-  </section>
-
   <section id="team">
     <div class="wrap">
       <div class="team-intro">
@@ -835,7 +497,7 @@
           <img src="images/benner-team.jpg" alt="Mitch and Ashley Benner among fall trees" width="1200" height="1500">
         </div>
         <div class="team-copy rv">
-          <p class="label" style="margin-bottom:22px"><b>(07)</b> The team</p>
+          <p class="label" style="margin-bottom:22px"><b>(01)</b> The team</p>
           <h2>Meet <em>The Benner Team.</em></h2>
           <p>We’re Mitch and Ashley Benner, a husband-and-wife real estate team with REMAX Alliance in Fort Collins. We love what we do: serving people well, helping families buy and sell homes, and having a good time along the way.</p>
           <p>Real estate is about more than closing a deal. It’s about the people and the places we call home, so we show up for this community well beyond the closing table, finding ways to give back and make Fort Collins and the towns around it an even better place to live.</p>
@@ -960,6 +622,344 @@
             <div class="sig">— Ashley</div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="label"><b>(02)</b> Services</span>
+        <div>
+          <h2>Buying, selling, or <em>moving here.</em></h2>
+          <p>Every move is different. Here's how we make yours a good one.</p>
+        </div>
+      </div>
+      <div class="services">
+        <article class="svc rv">
+          <span class="num">01 / Buy</span>
+          <h3>Buying a home</h3>
+          <ul><li>Neighborhood and school guidance</li><li>Early access to new listings</li><li>Offer strategy that wins</li><li>Inspection through closing</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="num">02 / Sell</span>
+          <h3>Selling your home</h3>
+          <ul><li>Pricing based on local sales data</li><li>Prep, staging and pro photography</li><li>Marketing that reaches buyers</li><li>Clear updates at every step</li></ul>
+        </article>
+        <article class="svc rv">
+          <span class="num">03 / Relocate</span>
+          <h3>Relocating to NoCo</h3>
+          <ul><li>Virtual tours and video walkthroughs</li><li>Commute and lifestyle matching</li><li>Local tips and trusted pros</li><li>Remote-friendly closings</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="search" style="padding-top:0">
+    <div class="wrap">
+      <div class="search rv">
+        <div class="search-top">
+          <div>
+            <p class="label" style="margin-bottom:18px"><b>(03)</b> Search homes</p>
+            <h2>Find your <em>next place.</em></h2>
+          </div>
+          <span class="label live"><i></i> Live MLS listings · updated daily</span>
+        </div>
+        <form id="home-search" method="GET" action="https://www.coloproperty.com/listing/list" target="_blank" rel="noopener">
+          <input type="hidden" name="searchFor" value="listing">
+          <input type="hidden" name="reportFormat" value="quick">
+          <input type="hidden" name="exclStatus" value=",S">
+          <div class="sf sf-town">
+            <label for="s-town">Town</label>
+            <select id="s-town" name="cityIds">
+              <option value="62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65">All NoCo towns</option>
+              <option value="8">Berthoud</option>
+              <option value="22">Eaton</option>
+              <option value="26">Evans</option>
+              <option value="30">Fort Collins</option>
+              <option value="33">Frederick</option>
+              <option value="37">Gill</option>
+              <option value="40">Greeley</option>
+              <option value="47">Johnstown</option>
+              <option value="55">Laporte</option>
+              <option value="62">Loveland</option>
+              <option value="65">Mead</option>
+              <option value="68">Milliken</option>
+              <option value="89">Severance</option>
+              <option value="95">Timnath</option>
+              <option value="100">Wellington</option>
+              <option value="104">Windsor</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-type">Property type</label>
+            <select id="s-type" name="typeIds">
+              <option value="1,2">All homes</option>
+              <option value="1">Houses only</option>
+              <option value="2">Condos &amp; townhomes</option>
+              <option value="7">Land</option>
+              <option value="8">Farm &amp; ranch</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-min">Min price</label>
+            <select id="s-min" name="prMin">
+              <option value="">No min</option>
+              <option value="200000">$200K</option>
+              <option value="300000">$300K</option>
+              <option value="400000">$400K</option>
+              <option value="500000">$500K</option>
+              <option value="600000">$600K</option>
+              <option value="700000">$700K</option>
+              <option value="800000">$800K</option>
+              <option value="1000000">$1M</option>
+              <option value="1250000">$1.25M</option>
+              <option value="1500000">$1.5M</option>
+              <option value="2000000">$2M</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-max">Max price</label>
+            <select id="s-max" name="prMax">
+              <option value="">No max</option>
+              <option value="300000">$300K</option>
+              <option value="400000">$400K</option>
+              <option value="500000">$500K</option>
+              <option value="600000">$600K</option>
+              <option value="700000">$700K</option>
+              <option value="800000">$800K</option>
+              <option value="1000000">$1M</option>
+              <option value="1250000">$1.25M</option>
+              <option value="1500000">$1.5M</option>
+              <option value="2000000">$2M</option>
+              <option value="3000000">$3M</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-bed">Beds</label>
+            <select id="s-bed" name="bed">
+              <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-bath">Baths</label>
+            <select id="s-bath" name="bath">
+              <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
+            </select>
+          </div>
+          <div class="sf">
+            <label for="s-sort">Sort by</label>
+            <select id="s-sort" name="orderBy">
+              <option value="prAsc">Low to high</option>
+              <option value="prDsc">High to low</option>
+              <option value="sqftDsc">Largest first</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-solid search-go">Search homes <span class="arr">→</span></button>
+        </form>
+        <div class="quick">
+          <span class="label" style="margin-right:6px">Popular</span>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62&amp;typeIds=1,2&amp;orderBy=prAsc">Loveland</a>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=30&amp;typeIds=1,2&amp;orderBy=prAsc">Fort Collins</a>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=1,2&amp;prMax=450000&amp;orderBy=prAsc">Under $450K</a>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=1,2&amp;prMin=1000000&amp;orderBy=prDsc">Luxury $1M+</a>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;cityIds=62,30,40,104,95,8,100,47,22,26,55,33,37,89,68,65&amp;typeIds=8&amp;orderBy=prAsc">Acreage &amp; ranches</a>
+          <a target="_blank" rel="noopener" href="https://www.coloproperty.com/listing/default/searchFor/openhouse">Open houses</a>
+        </div>
+        <p class="search-note">Results open in a new tab on ColoProperty.com, powered by IRES MLS. See something you like? <a href="#contact" class="link">Ask us</a> to set up a showing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="listings">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="label"><b>(04)</b> Our listings</span>
+        <div>
+          <h2>Featured <em>listings.</em></h2>
+          <p>Homes and land we're representing right now. Call or text for details or a private showing.</p>
+        </div>
+      </div>
+      <div class="lst-grid">
+        <article class="lst rv">
+          <div class="lst-media">
+            <a class="lst-photo" href="https://www.coloproperty.com/listing/details/1377556" target="_blank" rel="noopener" aria-label="See 27476 County Road 66 on ColoProperty"><img src="images/listing-cr66-gill.jpg" alt="27476 County Road 66, Gill, CO" loading="lazy"></a>
+            <span class="lst-place">Gill · Weld County</span>
+            <span class="lst-tag">Active</span>
+          </div>
+          <div class="lst-body">
+            <p class="lst-price">$585,000</p>
+            <h3>27476 County Road 66</h3>
+            <p class="label lst-city">Gill, CO 80624</p>
+            <ul class="lst-facts"><li>4 beds</li><li>2 baths</li><li>2,306 sq ft</li><li>1 acre</li></ul>
+            <p class="lst-desc">Built in 2023 on a full acre east of Greeley, with a quartz-style island, sliding glass doors and room to spread out.</p>
+            <div class="lst-foot">
+              <span>MLS IR1073064</span>
+              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="lst rv">
+          <div class="lst-media">
+            <a class="lst-photo" href="https://www.coloproperty.com/listing/details/1377608" target="_blank" rel="noopener" aria-label="See 621 Split Rock Dr on ColoProperty"><img src="images/listing-split-rock.jpg" alt="Plat map of 621 Split Rock Dr lot, Mineral First Subdivision, Loveland" loading="lazy"></a>
+            <span class="lst-place">Loveland · Larimer County</span>
+            <span class="lst-tag">Just listed</span>
+          </div>
+          <div class="lst-body">
+            <p class="lst-price">$600,000</p>
+            <h3>621 Split Rock Dr</h3>
+            <p class="label lst-city">Loveland, CO 80537</p>
+            <ul class="lst-facts"><li>Land</li><li>1.39 acres</li><li>PUD</li></ul>
+            <p class="lst-desc">A Planned Unit Development approved for up to 9 townhome or condo units, with commercial and/or residential uses. Utilities are on or directly adjacent to the lot.</p>
+            <div class="lst-foot">
+              <span>MLS IR1073115</span>
+              <a href="#contact" class="lst-link">Ask about it <span class="arr">→</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="lst-more rv">
+        <a href="#search" class="btn">Search all homes <span class="arr">→</span></a>
+        <a href="tel:+19702148430" class="btn btn-solid">Call 970.214.8430 <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="light">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="label"><b>(05)</b> Client reviews</span>
+        <div><h2>Don't take <em>our</em> word for it.</h2><p>What Mitch’s past clients have to say.</p></div>
+      </div>
+      <div class="rv-top">
+        <div class="rv-feature rv">
+          <p class="feature-q">Mitch is a human being, <em>not a robot.</em></p>
+          <p class="feature-body">He makes you feel totally comfortable, and explains everything you don’t understand in a way that makes sense to you. He is your best advocate, and makes sure that everything gets done the way it is supposed to. He was recommended by a close friend, and I would recommend him as well. Thanks for everything Mitch!!</p>
+          <span class="who">Yolanda B. — via Testimonial Tree</span>
+        </div>
+        <div class="rv-scores rv">
+          <a class="score" href="https://maps.google.com/?cid=13756215870699940094" target="_blank" rel="noopener">
+            <b>5.0</b>
+            <span><span class="stars">★★★★★</span><span class="label">17 reviews on Google →</span></span>
+          </a>
+          <a class="score" href="https://www.zillow.com/profile/mbenner4" target="_blank" rel="noopener">
+            <b>5.0</b>
+            <span><span class="stars">★★★★★</span><span class="label">Mitch’s 22 reviews on Zillow →</span></span>
+          </a>
+          <div class="score">
+            <b>38</b>
+            <span><span class="stars">★★★★★</span><span class="label">Mitch’s 5-star rating · 38 testimonials<br>via Testimonial Tree</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="tgrid">
+          <figure class="tcard rv">
+            <blockquote>Mitch drove my boyfriend and I all around northern Colorado until we found the right house for us. He’s a wonderful guy and exceptional realtor! He will listen to your needs and provide you with as many options as you can handle to find your perfect house. 10/10 recommend!!</blockquote>
+            <figcaption><span class="tname">Cynthia C.</span><span class="label">Google · Buyers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch has helped us buy two of our homes and has been the greatest support in both experiences! He guided us through our first home buying experience, answered all of our questions and made us feel comfortable with such a big decision. When we decided to sell our home, he made it very easy to get our home ready to sell.</blockquote>
+            <figcaption><span class="tname">Lana F.</span><span class="label">Google · Buyers &amp; sellers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch came through big for me on a first-time purchase in a &quot;time is of the essence&quot; period when rates were rapidly on the rise. His knowledge, experience, and established procedures were invaluable and made the entire process extremely smooth and quick.</blockquote>
+            <figcaption><span class="tname">Adam C.</span><span class="label">Google · First-time buyer</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch is the man! Best part of what he does is letting you decide what you want to see. He never pressures you or rushes your decisions. He stands by to assist and was instrumental in helping us not only buy a house, but find the best rates.</blockquote>
+            <figcaption><span class="tname">Ian R.</span><span class="label">Google · Buyers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch helped my husband &amp; I find our perfect home when we were moving from out of state and then again a few years later when we wanted to move out of town. He really helped us understand the process &amp; is so personable. He made us feel like family &amp; we are so forever grateful!</blockquote>
+            <figcaption><span class="tname">Allison G.</span><span class="label">Google · Relocating buyers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch has been our realtor for quite a while now, on multiple transactions, and he has always gone above and beyond! There are so many realtors out there now, but long-term experience across different economic times is worth finding the right one!</blockquote>
+            <figcaption><span class="tname">Joshua B.</span><span class="label">Google · Repeat clients</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch is a phenomenal realtor. He asks the right questions to understand your needs and get you where you need to be. You can tell he has vast experience in the northern Colorado market. He knows where the market is and where it&#x27;s going, which allows you to plan accordingly. As an out of town seller, Mitch handled everything for me! I was in great hands. Thank you!</blockquote>
+            <figcaption><span class="tname">Brent U.</span><span class="label">Testimonial Tree · Out-of-town seller</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>We live in Virginia, over 1600 miles away from Greeley. Mitch did a wonderful job walking us through each step of purchasing a home. He went above and beyond answering questions, FaceTiming us for tours, and taking care of every little detail!</blockquote>
+            <figcaption><span class="tname">Max &amp; Janet T.</span><span class="label">Testimonial Tree · Buyers, Greeley</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch was the perfect realtor. Never pushy and seemed one step ahead when we asked questions or inquired about properties. A+ Realtor.</blockquote>
+            <figcaption><span class="tname">Home buyers</span><span class="label">Zillow · Johnstown</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch kept in constant contact with me throughout the process. First time buying a home in 20 years, and in a completely new state. Mitch walked me through every question I had, showed us everything about the areas I was looking in, and was completely honest throughout. Ended up getting exactly what I was looking for.</blockquote>
+            <figcaption><span class="tname">Josh M.</span><span class="label">Testimonial Tree · Relocating buyer</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch is attentive, responsive, patient, knowledgable, diligent, and so much fun! More than just an agent, he and his family have become dear friends.</blockquote>
+            <figcaption><span class="tname">Richard &amp; Stacy W.</span><span class="label">Testimonial Tree</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch was extremely professional and knowledgeable during each stage of selling our home. He checked in frequently to be sure we understood each step. We would highly recommend Mitch to anyone for their real estate needs.</blockquote>
+            <figcaption><span class="tname">Mike &amp; Lisa M.</span><span class="label">Testimonial Tree · Sellers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch did a great job selling our house. He had a concrete plan put together, we stuck with it and everything went better than we had hoped. I&#x27;ve already recommended him to a few friends and will continue to do so in the future.</blockquote>
+            <figcaption><span class="tname">Marcin T.</span><span class="label">Testimonial Tree · Sellers</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch was with us 100% of the way, always answered any questions we had. He was honest, driven and committed to every aspect of the process.</blockquote>
+            <figcaption><span class="tname">Spencer S. &amp; Joy D.</span><span class="label">Testimonial Tree</span></figcaption>
+          </figure>
+          <figure class="tcard rv">
+            <blockquote>Mitch was wonderful to work with and helped us find the perfect first home!</blockquote>
+            <figcaption><span class="tname">Buyers &amp; sellers</span><span class="label">Zillow · Windsor</span></figcaption>
+          </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="communities" class="light" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="label"><b>(06)</b> Communities</span>
+        <div>
+          <h2>Northern Colorado, <em>town by town.</em></h2>
+          <p>From college-town neighborhoods to small towns with room to breathe. Tap a town to see homes for sale there.</p>
+        </div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter communities by county">
+        <button class="on" data-f="all">All</button>
+        <button data-f="larimer">Larimer County</button>
+        <button data-f="weld">Weld County</button>
+      </div>
+      <div class="towns">
+        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=62" target="_blank" rel="noopener"><span class="n">01</span><h3>Loveland</h3><span class="county">Larimer Co.</span><p>Lakes, public sculpture, and the gateway to Big Thompson Canyon.</p><span class="go">→</span></a>
+        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=30" target="_blank" rel="noopener"><span class="n">02</span><h3>Fort Collins</h3><span class="county">Larimer Co.</span><p>Old Town, Colorado State University, and trails up to Horsetooth Reservoir.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=40" target="_blank" rel="noopener"><span class="n">03</span><h3>Greeley</h3><span class="county">Weld Co.</span><p>Home of the University of Northern Colorado, with a wide range of prices.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=104" target="_blank" rel="noopener"><span class="n">04</span><h3>Windsor</h3><span class="county">Weld / Larimer Co.</span><p>Lakeside neighborhoods and golf communities between Fort Collins and Greeley.</p><span class="go">→</span></a>
+        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=95" target="_blank" rel="noopener"><span class="n">05</span><h3>Timnath</h3><span class="county">Larimer Co.</span><p>Newer construction and planned communities just east of Fort Collins.</p><span class="go">→</span></a>
+        <a class="town" data-c="larimer weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=8" target="_blank" rel="noopener"><span class="n">06</span><h3>Berthoud</h3><span class="county">Larimer / Weld Co.</span><p>Small-town main street with mountain views and easy I-25 access.</p><span class="go">→</span></a>
+        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=100" target="_blank" rel="noopener"><span class="n">07</span><h3>Wellington</h3><span class="county">Larimer Co.</span><p>A quieter, close-knit town a short drive north of Fort Collins.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=47" target="_blank" rel="noopener"><span class="n">08</span><h3>Johnstown</h3><span class="county">Weld / Larimer Co.</span><p>A fast-growing town with new neighborhoods and quick I-25 access.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=22" target="_blank" rel="noopener"><span class="n">09</span><h3>Eaton</h3><span class="county">Weld Co.</span><p>Small-town living with a strong community feel, just north of Greeley.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=26" target="_blank" rel="noopener"><span class="n">10</span><h3>Evans</h3><span class="county">Weld Co.</span><p>Established and newer neighborhoods along Greeley&#x27;s southern edge.</p><span class="go">→</span></a>
+        <a class="town" data-c="larimer" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=55" target="_blank" rel="noopener"><span class="n">11</span><h3>Laporte</h3><span class="county">Larimer Co.</span><p>Acreage, horse properties and foothills views northwest of Fort Collins.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=33" target="_blank" rel="noopener"><span class="n">12</span><h3>Frederick</h3><span class="county">Weld Co.</span><p>Growing southern Weld suburb with quick access to Boulder and Denver.</p><span class="go">→</span></a>
+        <a class="town" data-c="weld" href="https://www.coloproperty.com/listing/list?searchFor=listing&amp;reportFormat=quick&amp;exclStatus=,S&amp;orderBy=prAsc&amp;typeIds=1,2&amp;cityIds=37" target="_blank" rel="noopener"><span class="n">13</span><h3>Gill</h3><span class="county">Weld Co.</span><p>Rural properties and wide-open space out on the eastern plains.</p><span class="go">→</span></a>
+      </div>
+      <p class="towns-note">Also serving Severance, Milliken and Mead.</p>
+    </div>
+  </section>
+
+  <section id="valuation" class="val">
+    <span class="big" aria-hidden="true">value</span>
+    <div class="wrap">
+      <div class="rv">
+        <p class="label" style="margin-bottom:22px">(07) Home value</p>
+        <h2>What's your home <em>worth today?</em></h2>
+      </div>
+      <div class="rv">
+        <p>A free, no-pressure market analysis based on real sales in your neighborhood, not a robot's guess.</p>
+        <a href="#contact" class="btn btn-dark">Get my home value <span class="arr">→</span></a>
       </div>
     </div>
   </section>
